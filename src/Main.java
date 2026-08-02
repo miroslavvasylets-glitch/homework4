@@ -67,9 +67,9 @@ public class Main {
         } else {
             System.out.println("Мест нет");
         }
-        int one = 10;
-        int two = 25;
-        int three = 15;
+        int one = 11;
+        int two = 23;
+        int three = 14;
 
         if (one >= two && one >= three) {
             System.out.println("Наибольшее число: " + one);
